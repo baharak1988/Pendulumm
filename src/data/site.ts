@@ -44,7 +44,7 @@ export const SITE: Site = {
   font: "vazirmatn",
   uppercase: false,
   letters: "",
-  logo: "/webeta-logo.png",
+  logo: `${import.meta.env.BASE_URL}webeta-logo.png`,
   speed: 1,
   tileScale: 1,
 };
