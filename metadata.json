@@ -1,0 +1,8 @@
+{
+  "name": "پاندول — مدار استودیو",
+  "description": "هیرو سه‌بعدی تعاملی با متن فارسی و جابه‌جایی سوال و جواب روی خط آونگ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
