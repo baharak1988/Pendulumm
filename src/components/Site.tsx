@@ -11,7 +11,6 @@ export function Site() {
     brand,
     brandSub,
     brandHref,
-    cta,
     tagline,
     link,
     font,
@@ -64,9 +63,6 @@ export function Site() {
           <span className="dot" aria-hidden="true" />
           <span>{brand}</span>
           {brandSub ? <b>{brandSub}</b> : null}
-        </a>
-        <a className="talk" href={cta.href}>
-          {cta.label}
         </a>
       </header>
       <main>

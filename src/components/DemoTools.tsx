@@ -183,14 +183,6 @@ export function DemoTools({ site, setSite }: Props) {
                   onChange={(e) => set({ link: { ...site.link, label: e.target.value } })}
                 />
               </label>
-              <label>
-                متن دکمه
-                <input
-                  value={site.cta.label}
-                  maxLength={24}
-                  onChange={(e) => set({ cta: { ...site.cta, label: e.target.value } })}
-                />
-              </label>
             </fieldset>
 
             <fieldset>
